@@ -3263,6 +3263,13 @@
   },
   {
     "date": "2026-12-12",
+    "venue": "Grist Iron Brewing",
+    "artist": "Live Music Lineup: Betts Carter Duo",
+    "time": "5–8 PM",
+    "url": "https://www.gristironbrewing.com"
+  },
+  {
+    "date": "2026-12-12",
     "venue": "Scale House Brewery",
     "artist": "Bluegrass Alley",
     "time": "6:00 PM - 9:00 PM",
@@ -3374,6 +3381,13 @@
     "url": "https://www.twogoatsbrewing.com"
   },
   {
+    "date": "2026-12-19",
+    "venue": "Two Goats Brewing",
+    "artist": "Holiday Party!",
+    "time": "4–10 PM",
+    "url": "https://www.twogoatsbrewing.com"
+  },
+  {
     "date": "2026-12-20",
     "venue": "Grist Iron Brewing",
     "artist": "Sunday Trivia with FLX Trivia",
@@ -3400,6 +3414,13 @@
     "artist": "Winter Break",
     "time": "12:00 PM12:00",
     "url": "https://www.twogoatsbrewing.com"
+  },
+  {
+    "date": "2026-12-26",
+    "venue": "Grist Iron Brewing",
+    "artist": "Live Music Lineup: Josh Ketchum",
+    "time": "5–8 PM",
+    "url": "https://www.gristironbrewing.com"
   },
   {
     "date": "2026-12-27",
